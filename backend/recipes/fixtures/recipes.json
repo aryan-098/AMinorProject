@@ -1,0 +1,38 @@
+[
+  {
+    "model": "recipes.recipe",
+    "pk": 1,
+    "fields": {
+      "title": "Tomato Pasta",
+      "ingredients": ["pasta", "tomato", "garlic", "olive oil", "salt"],
+      "instructions": "Boil pasta. Saute garlic in olive oil, add tomatoes, simmer, combine.",
+      "tags": ["vegetarian", "quick"],
+      "cook_time_minutes": 25,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 2,
+    "fields": {
+      "title": "Vegetable Stir Fry",
+      "ingredients": ["broccoli", "carrot", "soy sauce", "garlic", "ginger", "oil"],
+      "instructions": "Stir fry vegetables with garlic and ginger, add soy sauce.",
+      "tags": ["vegan", "quick"],
+      "cook_time_minutes": 20,
+      "created_at": "2025-01-02T00:00:00Z"
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 3,
+    "fields": {
+      "title": "Chicken Fried Rice",
+      "ingredients": ["rice", "chicken", "egg", "soy sauce", "peas", "carrot", "oil"],
+      "instructions": "Cook chicken, scramble egg, stir fry rice with vegetables and soy sauce.",
+      "tags": ["non-vegetarian"],
+      "cook_time_minutes": 30,
+      "created_at": "2025-01-03T00:00:00Z"
+    }
+  }
+]
